@@ -1,0 +1,24 @@
+# NOTICE
+
+ScopedPay — session-scoped tUSD8 payments for agents & merchants on Aevum.
+Copyright (c) 2026 Bung Seula (bunsel01). MIT License (see LICENSE).
+
+## Third-party components
+
+- **Aevum Starter Kit** (MIT, © PQA Labs) — https://github.com/qday-io/aevum-starter-kit
+  Design patterns reused with credit: the invoice-bound EIP-3009 nonce
+  (`authorizationNonce`), chunked `eth_getLogs` reading (≤1,000 blocks), and the
+  sign-and-relay gasless payment flow. No starter-kit code is copied into this
+  repository; all ScopedPay code is authored from scratch.
+- **OpenZeppelin Contracts 5.1.0** (MIT) — Ownable, Pausable, ReentrancyGuard,
+  SafeERC20, ERC20/EIP712/ECDSA (test mock only). Pinned to 5.1.0 because its
+  `ReentrancyGuard` is storage-based and therefore Shanghai-safe; the
+  `*Transient` variants require Cancun opcodes and are not used.
+- **forge-std v1.17.0** (MIT) — Foundry standard library (tests only).
+- **viem** (MIT) — CLI scripts (`scripts/`).
+
+## Testnet notes
+
+tUSD8 on Aevum testnet: `0x456569838f1d43009A91ebA4263147Afd7233483`
+(6 decimals, EIP-2612 + EIP-3009, EIP-712 domain name "tUSD8", version "2").
+No test keys, keystores, or wallet material are included in this repository.

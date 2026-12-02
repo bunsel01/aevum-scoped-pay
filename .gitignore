@@ -1,0 +1,23 @@
+# Build outputs
+/out/
+/cache/
+/lib/
+
+# Secrets — never commit key material
+wallet/
+.env
+.env.*
+*.key
+*.pem
+keystore/
+*.keystore
+
+# Node
+node_modules/
+dist/
+
+# Editor / OS
+.DS_Store
+
+# Foundry broadcast artifacts (may reference local keys)
+/broadcast/
