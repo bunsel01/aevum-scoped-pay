@@ -55,13 +55,13 @@ flowchart LR
 | Deploy script | `script/Deploy.s.sol` |
 | CLI scripts | `scripts/*.mjs` (viem, Node 22+) |
 
-## Testnet addresses (Phase 2 — to be filled)
+## Testnet addresses
 
 | Item | Value |
 |---|---|
-| ScopedPay contract | _(not deployed yet)_ |
-| Deploy tx | _(not deployed yet)_ |
-| Deployed commit | _(not deployed yet)_ |
+| ScopedPay contract | [`0xF454C064D1e91132F43e3eFA1F1767B7a36251F4`](https://explorer-test.qday.info/address/0xF454C064D1e91132F43e3eFA1F1767B7a36251F4) |
+| Deploy tx | [`0x4d924770fdc5da0f13fb3ffd183642f2237972a702d7da1062b921905cc3fbd4`](https://explorer-test.qday.info/tx/0x4d924770fdc5da0f13fb3ffd183642f2237972a702d7da1062b921905cc3fbd4) |
+| Deployed commit | `bb41452` |
 | tUSD8 | [`0x456569838f1d43009A91ebA4263147Afd7233483`](https://explorer-test.qday.info/address/0x456569838f1d43009A91ebA4263147Afd7233483) |
 | Explorer | https://explorer-test.qday.info |
 | Chain | Aevum testnet, chain id 44005, Shanghai EVM, gas token tQDAY |
